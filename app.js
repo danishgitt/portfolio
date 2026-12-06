@@ -1,0 +1,392 @@
+const PROJECTS = [
+  {
+    id: "calcuttarx",
+    title: "CalcuttaRx — Pharmacy Billing CRM & Stock WebApp",
+    domain: "pharmacybills.vercel.app",
+    url: "https://pharmacybills.vercel.app/",
+    repo: "https://github.com/danishgitt/pharmacy-billing",
+    category: "webapp",
+    status: "Live Production",
+    statusType: "live",
+    summary:
+      "Built directly from real medical-store pain points: handles GST 2.0 tax slabs (Nil/5%/18%/40%), batch & expiry tracking, Schedule H regulatory logs, GSTR-1/3B summaries, and prescription photo/PDF attachments.",
+    stack: ["Next.js", "React", "Node.js", "Express", "MongoDB", "Vercel"],
+    architecture: [
+      { layer: "Frontend UI", detail: "Next.js Pages Router + React state-driven billing POS, responsive tables, and printable GST invoice templates." },
+      { layer: "Backend & Data", detail: "Node.js / Express REST endpoints backed by MongoDB collections for batches, suppliers, invoices, returns, and Schedule H registers." },
+      { layer: "Domain Compliance", detail: "Enforces FIFO/FEFO expiry warnings, GST slab splitting, and attachment tracking for regulated prescriptions." },
+      { layer: "Why This Stack", detail: "Flexible document schema in MongoDB handles varied pharma SKU attributes (salt, batch, MRP, HSN) cleanly while Next.js deploys fast on Vercel." }
+    ]
+  },
+  {
+    id: "calcuttanode",
+    title: "Calcutta Node — IT Services & Growth Agency Portal",
+    domain: "calcuttanode.vercel.app",
+    url: "https://calcuttanode.vercel.app/",
+    repo: "https://github.com/danishgitt/calcuttanode",
+    category: "webapp",
+    status: "Planned Startup (On Hold)",
+    statusType: "hold",
+    summary:
+      "My planned agency storefront & service portal for Kolkata SMBs covering remote IT support, web engineering, UI/UX design, and digital growth retainers.",
+    stack: ["React", "Vite", "Google Identity Services", "Modern CSS", "Vercel"],
+    architecture: [
+      { layer: "Frontend SPA", detail: "Vite-bundled React application with custom typography (Space Grotesk, Inter, JetBrains Mono) and PWA manifest." },
+      { layer: "Authentication", detail: "Google Identity Services (GSI) client integration for low-friction user sign-in." },
+      { layer: "Status Context", detail: "Planned agency initiative currently paused while prioritizing full-time enterprise delivery and PCI registration." },
+      { layer: "Why This Stack", detail: "Vite + React keeps bundle sizes lean and instant-loading for B2B lead conversion." }
+    ]
+  },
+  {
+    id: "alvogrow",
+    title: "Alvo Grow — Enterprise Services & Learning Hub",
+    domain: "alvogrow-web.vercel.app",
+    url: "https://alvogrow-web.vercel.app/",
+    repo: null,
+    category: "webapp",
+    status: "Startup Build (Delayed for D.Pharm Exams)",
+    statusType: "hold",
+    summary:
+      "Multi-service enterprise & academic learning hub architected for a startup engagement; delivery was paused during my D.Pharm final exam cycle.",
+    stack: ["Next.js (App Router)", "React", "Server Components", "Vercel Edge"],
+    architecture: [
+      { layer: "Routing & Rendering", detail: "Next.js App Router architecture using React Server Components and RSC payload streaming." },
+      { layer: "Platform Scope", detail: "Structured to separate corporate service landing funnels from modular learning pathways." },
+      { layer: "Status Context", detail: "Paused mid-build due to D.Pharm board exam schedule; core app shell and routing live on Vercel." }
+    ]
+  },
+  {
+    id: "absmath",
+    title: "Assam Bangiya Saraswat Math — Heritage Trust Portal",
+    domain: "absmath.vercel.app",
+    url: "https://absmath.vercel.app/",
+    repo: "https://github.com/danishgitt/absmath",
+    category: "frontend",
+    status: "Live Production",
+    statusType: "live",
+    summary:
+      "Official web portal for a historic monastic institution established in 1912 in Kokilamukh, Jorhat, combining heritage typography with cloud data sync and PWA installability.",
+    stack: ["HTML5", "Tailwind CSS", "JavaScript", "Supabase", "PWA Manifest"],
+    architecture: [
+      { layer: "Frontend & Styling", detail: "Tailwind CSS utility system paired with custom heritage display fonts (Cinzel Decorative, Marcellus, Rozha One, Plus Jakarta Sans)." },
+      { layer: "Backend-as-a-Service", detail: "Supabase JS client (`supabase-client.js`) for dynamic notices, event records, and structured content updates without heavy server ops." },
+      { layer: "Offline & Mobile", detail: "Web App Manifest (`manifest.webmanifest`) enabling mobile home-screen installation for devotees." }
+    ]
+  },
+  {
+    id: "implex",
+    title: "Implex Engineering Works — Industrial B2B Showcase",
+    domain: "implexengineeringworks.vercel.app",
+    url: "https://implexengineeringworks.vercel.app/",
+    repo: null,
+    category: "frontend",
+    status: "Live Production",
+    statusType: "live",
+    summary:
+      "High-trust B2B manufacturing catalog for a Howrah-based producer of EOT crane spares, gearboxes, railway parts, and hydraulic cylinders.",
+    stack: ["HTML5", "Bootstrap 5", "Swiper.js", "GLightbox", "AOS", "Vercel"],
+    architecture: [
+      { layer: "Responsive Grid", detail: "Bootstrap 5 grid system ensuring technical spec sections and product galleries stay legible across shop-floor tablets and desktops." },
+      { layer: "Interactive Media", detail: "Swiper.js carousels, GLightbox zoom inspection for heavy machinery parts, and AOS scroll reveal choreography." },
+      { layer: "SEO & Performance", detail: "Zero runtime framework overhead; static asset delivery on Vercel edge CDN." }
+    ]
+  },
+  {
+    id: "alharam",
+    title: "Al Haram Abaya & Boutique — Modest Fashion Storefront",
+    domain: "alharamabaya.com",
+    url: "https://alharamabaya.com/",
+    repo: null,
+    category: "frontend",
+    status: "Live Production",
+    statusType: "live",
+    summary:
+      "Lightweight product catalog and wholesale inquiry site for a Kolkata modest-wear boutique offering imported Korean, Indonesian, and Turkish fabrics.",
+    stack: ["HTML5", "Custom CSS3", "Modular Vanilla JS", "Hostinger CDN"],
+    architecture: [
+      { layer: "Catalog Engine", detail: "Data-driven `catalog.js` and `main.js` modules rendering collections cleanly without heavy e-commerce database latency." },
+      { layer: "Asset Delivery", detail: "Cache-busted CSS/JS bundles and optimized product media served behind Hostinger CDN (`hcdn`)." },
+      { layer: "Conversion Flow", detail: "Built for fast mobile browsing in local Indian cellular networks with direct retail & wholesale inquiry paths." }
+    ]
+  },
+  {
+    id: "cinecrest",
+    title: "Cinecrest Artist Management — Talent Booking Agency",
+    domain: "cinecrestartist.com",
+    url: "https://cinecrestartist.com/",
+    repo: null,
+    category: "wordpress",
+    status: "Live Production",
+    statusType: "live",
+    summary:
+      "Artist curation and live event booking website for a Mumbai entertainment agency managing singers, live bands, DJs, and celebrity talent.",
+    stack: ["WordPress 7", "PHP 8.3", "Astra Theme", "Elementor", "WooCommerce", "Chaty"],
+    architecture: [
+      { layer: "CMS & Builder", detail: "WordPress 7 on PHP 8.3 with Astra + Elementor external CSS print method and font-display swap for faster Core Web Vitals." },
+      { layer: "Lead Capture", detail: "Chaty floating multi-channel widget routing event inquiries straight to WhatsApp and booking desks." },
+      { layer: "Extensibility", detail: "WooCommerce-ready foundation for structured talent packages and booking deposits." }
+    ]
+  },
+  {
+    id: "epcengg",
+    title: "EPC Engineering — Turnkey Industrial Portal",
+    domain: "epcengg.com",
+    url: "https://epcengg.com/",
+    repo: null,
+    category: "wordpress",
+    status: "Live Production",
+    statusType: "live",
+    summary:
+      "Corporate website for an MSME-registered turnkey industrial engineering firm covering mechanical, electrical, structural, and pollution-control works.",
+    stack: ["WordPress 7", "PHP 8.3", "LiteSpeed", "Astra", "Elementor", "Forminator", "Smart Slider 3"],
+    architecture: [
+      { layer: "Server & Caching", detail: "LiteSpeed web server with PHP 8.3 and Astra minified styles for fast B2B page loads." },
+      { layer: "Lead & RFQ Forms", detail: "Forminator validation + Select2 dropdowns capturing structured project RFQs cleanly." },
+      { layer: "Presentation", detail: "Smart Slider 3 + Elementor modular sections tailored for non-technical client handoff and editing." }
+    ]
+  }
+];
+
+const GITHUB_FALLBACK = [
+  {
+    name: "wifimerger",
+    language: "Go",
+    description: "Multi-link connection bonder combining Wi-Fi, Ethernet, and mobile hotspots locally via a userland TCP/IP stack (gVisor + tun2socks).",
+    html_url: "https://github.com/danishgitt/wifimerger",
+    stars: 0
+  },
+  {
+    name: "pharmacy-billing",
+    language: "JavaScript",
+    description: "MERN Pharmacy Billing & Inventory System — GST 2.0 slabs, batch/expiry tracking, Schedule H compliance, and prescription attachments.",
+    html_url: "https://github.com/danishgitt/pharmacy-billing",
+    stars: 0
+  },
+  {
+    name: "AI-ContentCreation",
+    language: "Python",
+    description: "Autonomous AI YouTube video studio: Gemini research & scripts, Azure neural TTS, audio ducking, SRT captions, and SEO.",
+    html_url: "https://github.com/danishgitt/AI-ContentCreation",
+    stars: 0
+  },
+  {
+    name: "AI-FreeModels",
+    language: "Web / Python",
+    description: "Curated index of free LLMs, vector stores, agent frameworks & MCP tools with interactive dashboard and VRAM calculator.",
+    html_url: "https://github.com/danishgitt/AI-FreeModels",
+    stars: 2
+  },
+  {
+    name: "n8n-automation-templates",
+    language: "Automation",
+    description: "Collection of 100+ ready-to-import n8n AI-native, business process, and DevOps automation workflows.",
+    html_url: "https://github.com/danishgitt/n8n-automation-templates",
+    stars: 0
+  },
+  {
+    name: "D.Pharm-II-MasterPrep",
+    language: "HTML / JS",
+    description: "ER-2020 D.Pharm 2nd Year exam preparation web portal with roadmaps, past-year questions, and interactive quizzes.",
+    html_url: "https://github.com/danishgitt/D.Pharm-II-MasterPrep",
+    stars: 0
+  }
+];
+
+const gridEl = document.getElementById("projectsGrid");
+const ghGridEl = document.getElementById("githubGrid");
+const ghSyncEl = document.getElementById("ghSyncStatus");
+const searchInput = document.getElementById("searchInput");
+const filterTabs = document.querySelectorAll(".tab");
+
+let activeFilter = "all";
+let searchQuery = "";
+
+function renderProjects() {
+  const q = searchQuery.trim().toLowerCase();
+  const filtered = PROJECTS.filter((p) => {
+    const matchesCat = activeFilter === "all" || p.category === activeFilter;
+    const haystack = `${p.title} ${p.domain} ${p.summary} ${p.stack.join(" ")}`.toLowerCase();
+    const matchesQuery = !q || haystack.includes(q);
+    return matchesCat && matchesQuery;
+  });
+
+  if (!filtered.length) {
+    gridEl.innerHTML = `<p style="color:var(--text-muted)">No matching projects found for "${searchQuery}".</p>`;
+    return;
+  }
+
+  gridEl.innerHTML = filtered
+    .map(
+      (p) => `
+      <article class="project-card">
+        <div>
+          <div class="card-top">
+            <span class="domain-pill">${p.domain}</span>
+            <span class="status-badge ${p.statusType === "live" ? "status-live" : "status-hold"}">${p.status}</span>
+          </div>
+          <h3>${p.title}</h3>
+          <p>${p.summary}</p>
+        </div>
+        <div>
+          <div class="tag-row" style="margin-bottom:0.85rem;">
+            ${p.stack.map((s) => `<span class="tag">${s}</span>`).join("")}
+          </div>
+          <div class="card-actions">
+            <a href="${p.url}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Visit Live Site &nearr;</a>
+            <button type="button" class="btn btn-secondary btn-sm" data-inspect="${p.id}">Inspect Architecture</button>
+            ${p.repo ? `<a href="${p.repo}" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">GitHub</a>` : ""}
+          </div>
+        </div>
+      </article>
+    `
+    )
+    .join("");
+}
+
+function renderGithub(repos) {
+  ghGridEl.innerHTML = repos
+    .map(
+      (r) => `
+      <a href="${r.html_url}" target="_blank" rel="noopener" class="gh-card">
+        <div>
+          <div class="gh-head">
+            <span class="gh-name">${r.name}</span>
+            <span class="gh-lang">${r.language || "Project"}${r.stargazers_count || r.stars ? ` &bull; ★ ${r.stargazers_count ?? r.stars}` : ""}</span>
+          </div>
+          <p class="gh-desc">${r.description || "Open-source project on GitHub."}</p>
+        </div>
+        <span style="font-size:0.8rem;color:var(--accent);font-weight:600;">View Repository &rarr;</span>
+      </a>
+    `
+    )
+    .join("");
+}
+
+async function syncGithub() {
+  renderGithub(GITHUB_FALLBACK);
+  try {
+    const res = await fetch("https://api.github.com/users/danishgitt/repos?per_page=100");
+    if (!res.ok) throw new Error("GitHub API limit");
+    const data = await res.json();
+    const preferred = new Set([
+      "wifimerger",
+      "pharmacy-billing",
+      "AI-ContentCreation",
+      "AI-FreeModels",
+      "n8n-automation-templates",
+      "D.Pharm-II-MasterPrep",
+      "calcuttamachinery-billing",
+      "absmath",
+      "calcuttanode"
+    ]);
+    const picked = data
+      .filter((r) => preferred.has(r.name))
+      .sort((a, b) => (b.stargazers_count - a.stargazers_count) || a.name.localeCompare(b.name))
+      .slice(0, 6);
+    if (picked.length) {
+      renderGithub(picked);
+      ghSyncEl.textContent = `Synced live (${data.length} public repos)`;
+    } else {
+      ghSyncEl.textContent = "Curated @danishgitt showcase";
+    }
+  } catch {
+    ghSyncEl.textContent = "Curated @danishgitt showcase";
+  }
+}
+
+// Modal handling
+const modal = document.getElementById("archModal");
+const modalTitle = document.getElementById("modalTitle");
+const modalCategory = document.getElementById("modalCategory");
+const modalSummary = document.getElementById("modalSummary");
+const modalStack = document.getElementById("modalStack");
+const modalMechanism = document.getElementById("modalMechanism");
+const modalLiveLink = document.getElementById("modalLiveLink");
+const modalRepoLink = document.getElementById("modalRepoLink");
+const closeModalBtn = document.getElementById("closeModalBtn");
+
+function openArchitectureModal(projectId) {
+  const p = PROJECTS.find((item) => item.id === projectId);
+  if (!p) return;
+  modalCategory.textContent = `${p.status}  •  ${p.domain}`;
+  modalTitle.textContent = p.title;
+  modalSummary.textContent = p.summary;
+  modalStack.innerHTML = p.stack.map((s) => `<span class="tag">${s}</span>`).join("");
+  modalMechanism.innerHTML = p.architecture
+    .map(
+      (step) => `
+      <div class="arch-step">
+        <strong>${step.layer}</strong>
+        <span>${step.detail}</span>
+      </div>
+    `
+    )
+    .join("");
+  modalLiveLink.href = p.url;
+  if (p.repo) {
+    modalRepoLink.href = p.repo;
+    modalRepoLink.hidden = false;
+  } else {
+    modalRepoLink.hidden = true;
+  }
+  modal.hidden = false;
+  modal.setAttribute("aria-hidden", "false");
+}
+
+function closeModal() {
+  modal.hidden = true;
+  modal.setAttribute("aria-hidden", "true");
+}
+
+gridEl.addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-inspect]");
+  if (btn) openArchitectureModal(btn.getAttribute("data-inspect"));
+});
+closeModalBtn.addEventListener("click", closeModal);
+modal.addEventListener("click", (e) => {
+  if (e.target === modal) closeModal();
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !modal.hidden) closeModal();
+});
+
+// Filters & search
+filterTabs.forEach((tab) => {
+  tab.addEventListener("click", () => {
+    filterTabs.forEach((t) => t.classList.remove("active"));
+    tab.classList.add("active");
+    activeFilter = tab.getAttribute("data-filter");
+    renderProjects();
+  });
+});
+searchInput.addEventListener("input", (e) => {
+  searchQuery = e.target.value;
+  renderProjects();
+});
+
+// Theme toggle
+const themeToggle = document.getElementById("themeToggle");
+const themeIcon = document.getElementById("themeIcon");
+themeToggle.addEventListener("click", () => {
+  const root = document.documentElement;
+  const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+  root.setAttribute("data-theme", next);
+  themeIcon.textContent = next === "dark" ? "☀" : "☾";
+});
+
+// Copy email
+const copyEmailBtn = document.getElementById("copyEmailBtn");
+copyEmailBtn.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText("dnsh00786@gmail.com");
+    copyEmailBtn.textContent = "Copied: dnsh00786@gmail.com";
+    setTimeout(() => {
+      copyEmailBtn.textContent = "Copy Email Address";
+    }, 2200);
+  } catch {
+    copyEmailBtn.textContent = "dnsh00786@gmail.com";
+  }
+});
+
+renderProjects();
+syncGithub();
