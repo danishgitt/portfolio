@@ -29,30 +29,32 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
+  <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+  <div class="ambient-grid" aria-hidden="true"></div>
   <div class="bg-orb orb-1" aria-hidden="true"></div>
   <div class="bg-orb orb-2" aria-hidden="true"></div>
 
   <header class="topbar">
     <div class="container topbar-inner">
       <a href="#top" class="brand">
-        <span class="brand-dot"></span>
-        <span>Danish<span class="accent">.systems</span></span>
+        <span class="brand-mark">DS</span>
+        <span class="brand-text">Danish Shoaib</span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#work">Live Portals</a>
+        <a href="#work">Selected Work</a>
         <a href="#github">GitHub Lab</a>
-        <a href="#architecture">How I Build</a>
-        <a href="#credentials">Credentials</a>
+        <a href="#architecture">Workflow</a>
+        <a href="#credentials">Background</a>
       </nav>
       <div class="topbar-actions">
-        <button id="themeToggle" class="btn-icon" type="button" aria-label="Toggle color theme" title="Toggle Light/Dark theme">
+        <button id="themeToggle" class="btn-icon" type="button" aria-label="Toggle color theme" title="Switch Alabaster / Obsidian theme">
           <span id="themeIcon">☀</span>
         </button>
-        <a href="./Danish_Shoaib_Resume.pdf" class="btn btn-primary btn-sm" download>Download Resume PDF</a>
+        <a href="./Danish_Shoaib_Resume.pdf" class="btn btn-primary btn-sm" download>Resume PDF</a>
       </div>
     </div>
   </header>
@@ -60,46 +62,80 @@
   <main id="top">
     <!-- Hero -->
     <section class="hero container">
-      <div class="hero-top">
-        <img src="./assets/danish-passport.jpg" alt="Danish Shoaib" class="hero-avatar" width="76" height="76">
-        <div class="hero-badge">
-          <span class="pulse"></span>
-          Web Systems &bull; Technical SEO &bull; Data Analytics &amp; Engineering
+      <div class="hero-grid">
+        <div class="hero-main">
+          <div class="hero-top">
+            <img src="./assets/danish-passport.jpg" alt="Danish Shoaib" class="hero-avatar" width="76" height="76">
+            <div class="hero-badge">
+              <span class="pulse"></span>
+              Web Systems &bull; Technical SEO &bull; Data Analytics &amp; Engineering
+            </div>
+          </div>
+          <h1>
+            Architecting <span class="serif-accent">high-trust</span> web portals, CRMs, and growth systems.
+          </h1>
+          <p class="hero-lead">
+            I bridge real business operations (B.Com + 4 years running a retail pharmacy), structured AI-assisted delivery, and ongoing training in <strong>Data Engineering, Data Science &amp; Analytics</strong>. Instead of getting stalled by boilerplate syntax, I focus on system architecture, clean UX, SEO structure, and reliable production shipping.
+          </p>
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary">Explore 8 Live Projects</a>
+            <a href="./Danish_Shoaib_Resume.pdf" class="btn btn-secondary" download>Download Resume (PDF)</a>
+            <a href="./resume.html" class="btn btn-ghost" target="_blank" rel="noopener">View HTML Resume &nearr;</a>
+          </div>
         </div>
-      </div>
-      <h1>
-        I architect and ship <span class="gradient-text">web portals, business CRMs, and growth systems</span> without wasted friction.
-      </h1>
-      <p class="hero-lead">
-        I combine practical business operations (B.Com + 4 years running a retail pharmacy), structured AI-assisted engineering, and ongoing training in <strong>Data Engineering, Data Science &amp; Analytics</strong>. Instead of getting bogged down typing boilerplate from scratch, I focus on system architecture, prompt-driven execution, clean deployment, and measurable business outcomes.
-      </p>
-      <div class="hero-cta">
-        <a href="./Danish_Shoaib_Resume.pdf" class="btn btn-primary" download>Download Resume (PDF)</a>
-        <a href="./resume.html" class="btn btn-secondary" target="_blank" rel="noopener">View HTML Resume</a>
-        <a href="https://github.com/danishgitt" class="btn btn-ghost" target="_blank" rel="noopener">GitHub: @danishgitt &rarr;</a>
+
+        <!-- Executive Snapshot Panel -->
+        <aside class="hero-aside spotlight-card" aria-label="Executive Snapshot">
+          <div class="aside-head">
+            <span class="eyebrow">System Snapshot</span>
+            <span class="live-chip">8 Live Deployments</span>
+          </div>
+          <div class="snapshot-list">
+            <div class="snap-row">
+              <span>Primary Stack</span>
+              <strong>Next.js, React, WordPress, Node, MongoDB</strong>
+            </div>
+            <div class="snap-row">
+              <span>Execution Model</span>
+              <strong>Concept-First + AI-Prompted Delivery</strong>
+            </div>
+            <div class="snap-row">
+              <span>Current Track</span>
+              <strong>Data Engineering, Science &amp; Analytics</strong>
+            </div>
+            <div class="snap-row">
+              <span>Healthcare License</span>
+              <strong>D.Pharm &bull; PCI WB (Aug&ndash;Sep 2026)</strong>
+            </div>
+          </div>
+          <div class="aside-foot">
+            <a href="https://github.com/danishgitt" target="_blank" rel="noopener" class="mono-link">github.com/danishgitt &rarr;</a>
+            <button id="heroCopyEmail" type="button" class="mini-copy">Copy Email</button>
+          </div>
+        </aside>
       </div>
 
-      <!-- Bento Snapshot -->
+      <!-- Bento Metrics -->
       <div class="bento-stats">
-        <div class="stat-card">
-          <span class="stat-kicker">Live Production Sites</span>
+        <div class="stat-card spotlight-card">
+          <span class="stat-kicker">Production Footprint</span>
           <strong class="stat-val">8 Portals</strong>
-          <span class="stat-sub">Next.js, React, WordPress &amp; Custom JS</span>
+          <span class="stat-sub">SaaS CRM, B2B Industrial, Fashion &amp; CMS</span>
         </div>
-        <div class="stat-card">
-          <span class="stat-kicker">Engineering Approach</span>
-          <strong class="stat-val">AI-First Architect</strong>
-          <span class="stat-sub">Prompt systems + full-stack QA &amp; deploy</span>
+        <div class="stat-card spotlight-card">
+          <span class="stat-kicker">Build Philosophy</span>
+          <strong class="stat-val">Architecture First</strong>
+          <span class="stat-sub">Schemas, APIs &amp; AI-accelerated modules</span>
         </div>
-        <div class="stat-card">
-          <span class="stat-kicker">Current Upskilling</span>
-          <strong class="stat-val">Data &amp; ETL</strong>
-          <span class="stat-sub">SQL, Python, Data Modeling &amp; Analytics</span>
+        <div class="stat-card spotlight-card">
+          <span class="stat-kicker">Analytics &amp; ETL</span>
+          <strong class="stat-val">SQL &amp; Python</strong>
+          <span class="stat-sub">Connecting web apps to BI pipelines</span>
         </div>
-        <div class="stat-card">
-          <span class="stat-kicker">Healthcare License</span>
-          <strong class="stat-val">PCI Reg. Pharmacist</strong>
-          <span class="stat-sub">D.Pharm (West Bengal, Aug&ndash;Sep 2026)</span>
+        <div class="stat-card spotlight-card">
+          <span class="stat-kicker">Domain Discipline</span>
+          <strong class="stat-val">PCI Reg. 2026</strong>
+          <span class="stat-sub">GST 2.0, Schedule H &amp; retail operations</span>
         </div>
       </div>
     </section>
@@ -109,19 +145,19 @@
       <div class="section-head">
         <div>
           <span class="eyebrow">Portfolio Showcase</span>
-          <h2>8 Live Websites, Business Apps &amp; Ventures</h2>
-          <p class="section-desc">Every project below is live. Click <strong>Inspect Architecture</strong> on any card to view its data flow, tech stack rationale, and mechanism of action.</p>
+          <h2>Live Websites, Business Apps &amp; <span class="serif-accent">Ventures</span></h2>
+          <p class="section-desc">Filter by architecture or press <kbd>/</kbd> to search any stack. Select <strong>Inspect Architecture</strong> on any card to trace its data flow and mechanism of action.</p>
         </div>
         <div class="controls">
-          <input id="searchInput" type="search" class="search-input" placeholder="Search stack or project (e.g. Next.js, WordPress, GST)..." aria-label="Search projects">
+          <input id="searchInput" type="search" class="search-input" placeholder="Search stack or site (Next.js, WordPress, GST)..." aria-label="Search projects">
         </div>
       </div>
 
       <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
-        <button class="tab active" data-filter="all" type="button">All (8)</button>
+        <button class="tab active" data-filter="all" type="button">All Portals (8)</button>
         <button class="tab" data-filter="webapp" type="button">Web Apps &amp; SaaS</button>
         <button class="tab" data-filter="wordpress" type="button">WordPress &amp; CMS</button>
-        <button class="tab" data-filter="frontend" type="button">Custom Frontend &amp; Portals</button>
+        <button class="tab" data-filter="frontend" type="button">Custom Frontend</button>
       </div>
 
       <div id="projectsGrid" class="projects-grid"></div>
@@ -132,52 +168,39 @@
       <div class="section-head">
         <div>
           <span class="eyebrow">Open Source &amp; Automation</span>
-          <h2>GitHub Lab — <a href="https://github.com/danishgitt" target="_blank" rel="noopener" class="inline-link">@danishgitt</a></h2>
-          <p class="section-desc">Networking utilities, AI video/content pipelines, n8n workflows, and MERN repositories. Live repo stats sync directly from GitHub when online.</p>
+          <h2>GitHub Lab &mdash; <a href="https://github.com/danishgitt" target="_blank" rel="noopener" class="inline-link">@danishgitt</a></h2>
+          <p class="section-desc">Networking tools, AI content pipelines, n8n workflows, and MERN repositories synced from GitHub.</p>
         </div>
-        <span id="ghSyncStatus" class="sync-pill">Loading live GitHub stats...</span>
+        <span id="ghSyncStatus" class="sync-pill">Syncing @danishgitt...</span>
       </div>
       <div id="githubGrid" class="github-grid"></div>
     </section>
 
-    <!-- How I Work / Architecture Philosophy -->
+    <!-- Interactive Workflow & Mechanism Explorer -->
     <section id="architecture" class="section container">
       <div class="section-head">
         <div>
-          <span class="eyebrow">Workflow &amp; Architecture Philosophy</span>
-          <h2>Concept-First, AI-Accelerated Execution</h2>
-          <p class="section-desc">How I move from a blank client brief to a live, SEO-ready, database-backed system—aligned with modern IT &amp; growth teams.</p>
+          <span class="eyebrow">Delivery Method</span>
+          <h2>How I Take Ideas to <span class="serif-accent">Production</span></h2>
+          <p class="section-desc">Click through the four stages of how I design, prompt, verify, and connect modern web systems.</p>
         </div>
       </div>
 
-      <div class="pillars-grid">
-        <article class="pillar-card">
-          <div class="pillar-num">01</div>
-          <h3>System Blueprint Before Syntax</h3>
-          <p>I focus on understanding data schemas, API boundaries, authentication flows, caching, and user journeys first. Knowing <em>how the pieces connect</em> lets me direct AI models cleanly and spot bugs fast.</p>
-        </article>
-        <article class="pillar-card">
-          <div class="pillar-num">02</div>
-          <h3>Prompt-Driven Engineering Speed</h3>
-          <p>Using structured specifications with GPT, Claude, and Gemini, I skip repetitive boilerplate and ship production UIs, WordPress builds, and Next.js MVPs in days instead of weeks—then verify everything live.</p>
-        </article>
-        <article class="pillar-card">
-          <div class="pillar-num">03</div>
-          <h3>Bridging Web Apps to Data Pipelines</h3>
-          <p>By learning Data Engineering, Data Science &amp; Data Analytics, I am connecting operational apps (like pharmacy billing and lead forms) to clean SQL models, ETL workflows, and decision dashboards.</p>
-        </article>
-        <article class="pillar-card">
-          <div class="pillar-num">04</div>
-          <h3>Growth + Compliance Mindset</h3>
-          <p>Running a retail pharmacy and studying for PCI West Bengal registration taught me audit-ready accuracy (GST slabs, batch expiry, Schedule H logs), while 4+ years in SEO ensures every site is built to convert.</p>
-        </article>
+      <div class="workflow-shell spotlight-card">
+        <div class="workflow-tabs" role="tablist" aria-label="Delivery stages">
+          <button class="wf-tab active" data-stage="0" type="button"><span>01</span> System Blueprint</button>
+          <button class="wf-tab" data-stage="1" type="button"><span>02</span> AI-Assisted Build</button>
+          <button class="wf-tab" data-stage="2" type="button"><span>03</span> Data &amp; ETL Bridge</button>
+          <button class="wf-tab" data-stage="3" type="button"><span>04</span> Growth &amp; Compliance</button>
+        </div>
+        <div id="workflowPanel" class="workflow-panel" aria-live="polite"></div>
       </div>
     </section>
 
     <!-- Education & Contact -->
     <section id="credentials" class="section container">
       <div class="cred-layout">
-        <div class="cred-card">
+        <div class="cred-card spotlight-card">
           <span class="eyebrow">Education &amp; Licensing</span>
           <h2>Academic &amp; Domain Foundation</h2>
           <ul class="timeline">
@@ -189,12 +212,12 @@
             <li>
               <span class="time-badge">2024 &ndash; Present</span>
               <strong>Data Engineering, Data Science &amp; Data Analytics</strong>
-              <p>Active self-directed &amp; structured track: SQL, Python, ETL architecture, data modeling, and KPI reporting.</p>
+              <p>Ongoing track covering SQL, Python, ETL architecture, schema modeling, and decision dashboards.</p>
             </li>
             <li>
               <span class="time-badge">2020 &ndash; 2021</span>
               <strong>Digital Marketing, Web &amp; Graphics Designing</strong>
-              <p>Tech Mahindra Foundation — foundational training in SEO, web interfaces, and visual communication.</p>
+              <p>Tech Mahindra Foundation — foundational training in SEO, web interfaces, and visual design.</p>
             </li>
             <li>
               <span class="time-badge">2016 &ndash; 2019</span>
@@ -204,9 +227,9 @@
           </ul>
         </div>
 
-        <div class="contact-card">
-          <span class="eyebrow">Let's Connect</span>
-          <h2>Open to Web Systems, Growth &amp; Data Roles</h2>
+        <div class="contact-card spotlight-card">
+          <span class="eyebrow">Direct Contact</span>
+          <h2>Open to Web Systems, Growth &amp; <span class="serif-accent">Data</span> Roles</h2>
           <p>Available for full-time teams in Web Systems Delivery, Technical SEO, Project Coordination, and Data Analytics.</p>
           <div class="contact-list">
             <a href="mailto:dnsh00786@gmail.com" class="contact-item">
@@ -236,10 +259,10 @@
   </main>
 
   <footer class="footer container">
-    <p>Danish Shoaib &bull; Hooghly, West Bengal &bull; Built for fast review and responsive viewing across devices.</p>
+    <p>Danish Shoaib &bull; Champdani, Hooghly, West Bengal &bull; Built for fast review and responsive viewing across devices.</p>
   </footer>
 
-  <!-- Architecture Modal -->
+  <!-- Architecture Drawer / Modal -->
   <div id="archModal" class="modal-backdrop" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-panel">
       <div class="modal-head">
@@ -255,9 +278,12 @@
       <div class="modal-foot">
         <a id="modalLiveLink" href="#" target="_blank" rel="noopener" class="btn btn-primary">Open Live Site &nearr;</a>
         <a id="modalRepoLink" href="#" target="_blank" rel="noopener" class="btn btn-secondary" hidden>View Source on GitHub</a>
+        <button id="modalCopyUrlBtn" type="button" class="btn btn-ghost">Copy URL</button>
       </div>
     </div>
   </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
   <script src="./app.js"></script>
 </body>

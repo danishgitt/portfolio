@@ -8,33 +8,15 @@ const PROJECTS = [
     category: "webapp",
     status: "Live Production",
     statusType: "live",
+    featured: true,
     summary:
-      "Built directly from real medical-store pain points: handles GST 2.0 tax slabs (Nil/5%/18%/40%), batch & expiry tracking, Schedule H regulatory logs, GSTR-1/3B summaries, and prescription photo/PDF attachments.",
+      "Built directly from real medical-store operations: handles GST 2.0 tax slabs (Nil/5%/18%/40%), batch & expiry tracking, Schedule H regulatory logs, GSTR-1/3B summaries, and prescription photo/PDF attachments.",
     stack: ["Next.js", "React", "Node.js", "Express", "MongoDB", "Vercel"],
     architecture: [
       { layer: "Frontend UI", detail: "Next.js Pages Router + React state-driven billing POS, responsive tables, and printable GST invoice templates." },
       { layer: "Backend & Data", detail: "Node.js / Express REST endpoints backed by MongoDB collections for batches, suppliers, invoices, returns, and Schedule H registers." },
-      { layer: "Domain Compliance", detail: "Enforces FIFO/FEFO expiry warnings, GST slab splitting, and attachment tracking for regulated prescriptions." },
+      { layer: "Domain Compliance", detail: "Enforces FEFO expiry warnings, GST slab splitting, and attachment tracking for regulated prescriptions." },
       { layer: "Why This Stack", detail: "Flexible document schema in MongoDB handles varied pharma SKU attributes (salt, batch, MRP, HSN) cleanly while Next.js deploys fast on Vercel." }
-    ]
-  },
-  {
-    id: "calcuttanode",
-    title: "Calcutta Node — IT Services & Growth Agency Portal",
-    domain: "calcuttanode.vercel.app",
-    url: "https://calcuttanode.vercel.app/",
-    repo: "https://github.com/danishgitt/calcuttanode",
-    category: "webapp",
-    status: "Planned Startup (On Hold)",
-    statusType: "hold",
-    summary:
-      "My planned agency storefront & service portal for Kolkata SMBs covering remote IT support, web engineering, UI/UX design, and digital growth retainers.",
-    stack: ["React", "Vite", "Google Identity Services", "Modern CSS", "Vercel"],
-    architecture: [
-      { layer: "Frontend SPA", detail: "Vite-bundled React application with custom typography (Space Grotesk, Inter, JetBrains Mono) and PWA manifest." },
-      { layer: "Authentication", detail: "Google Identity Services (GSI) client integration for low-friction user sign-in." },
-      { layer: "Status Context", detail: "Planned agency initiative currently paused while prioritizing full-time enterprise delivery and PCI registration." },
-      { layer: "Why This Stack", detail: "Vite + React keeps bundle sizes lean and instant-loading for B2B lead conversion." }
     ]
   },
   {
@@ -56,6 +38,25 @@ const PROJECTS = [
     ]
   },
   {
+    id: "calcuttanode",
+    title: "Calcutta Node — IT Services & Growth Agency Portal",
+    domain: "calcuttanode.vercel.app",
+    url: "https://calcuttanode.vercel.app/",
+    repo: "https://github.com/danishgitt/calcuttanode",
+    category: "webapp",
+    status: "Planned Startup (On Hold)",
+    statusType: "hold",
+    summary:
+      "Planned agency storefront & service portal for SMBs covering remote IT support, web engineering, UI/UX design, and digital growth retainers.",
+    stack: ["React", "Vite", "Google Identity Services", "Modern CSS", "Vercel"],
+    architecture: [
+      { layer: "Frontend SPA", detail: "Vite-bundled React application with custom typography (Space Grotesk, Inter, JetBrains Mono) and PWA manifest." },
+      { layer: "Authentication", detail: "Google Identity Services (GSI) client integration for low-friction user sign-in." },
+      { layer: "Status Context", detail: "Planned agency initiative currently on hold while focusing on full-time delivery and PCI completion." },
+      { layer: "Why This Stack", detail: "Vite + React keeps bundle sizes lean and instant-loading for B2B lead conversion." }
+    ]
+  },
+  {
     id: "absmath",
     title: "Assam Bangiya Saraswat Math — Heritage Trust Portal",
     domain: "absmath.vercel.app",
@@ -69,8 +70,8 @@ const PROJECTS = [
     stack: ["HTML5", "Tailwind CSS", "JavaScript", "Supabase", "PWA Manifest"],
     architecture: [
       { layer: "Frontend & Styling", detail: "Tailwind CSS utility system paired with custom heritage display fonts (Cinzel Decorative, Marcellus, Rozha One, Plus Jakarta Sans)." },
-      { layer: "Backend-as-a-Service", detail: "Supabase JS client (`supabase-client.js`) for dynamic notices, event records, and structured content updates without heavy server ops." },
-      { layer: "Offline & Mobile", detail: "Web App Manifest (`manifest.webmanifest`) enabling mobile home-screen installation for devotees." }
+      { layer: "Backend-as-a-Service", detail: "Supabase JS client (supabase-client.js) for dynamic notices, event records, and structured content updates." },
+      { layer: "Offline & Mobile", detail: "Web App Manifest (manifest.webmanifest) enabling mobile home-screen installation for visitors." }
     ]
   },
   {
@@ -86,7 +87,7 @@ const PROJECTS = [
       "High-trust B2B manufacturing catalog for a Howrah-based producer of EOT crane spares, gearboxes, railway parts, and hydraulic cylinders.",
     stack: ["HTML5", "Bootstrap 5", "Swiper.js", "GLightbox", "AOS", "Vercel"],
     architecture: [
-      { layer: "Responsive Grid", detail: "Bootstrap 5 grid system ensuring technical spec sections and product galleries stay legible across shop-floor tablets and desktops." },
+      { layer: "Responsive Grid", detail: "Bootstrap 5 grid system ensuring technical spec sections and product galleries stay legible across tablets and desktops." },
       { layer: "Interactive Media", detail: "Swiper.js carousels, GLightbox zoom inspection for heavy machinery parts, and AOS scroll reveal choreography." },
       { layer: "SEO & Performance", detail: "Zero runtime framework overhead; static asset delivery on Vercel edge CDN." }
     ]
@@ -101,12 +102,12 @@ const PROJECTS = [
     status: "Live Production",
     statusType: "live",
     summary:
-      "Lightweight product catalog and wholesale inquiry site for a Kolkata modest-wear boutique offering imported Korean, Indonesian, and Turkish fabrics.",
+      "Lightweight product catalog and wholesale inquiry site for a modest-wear boutique offering imported Korean, Indonesian, and Turkish fabrics.",
     stack: ["HTML5", "Custom CSS3", "Modular Vanilla JS", "Hostinger CDN"],
     architecture: [
-      { layer: "Catalog Engine", detail: "Data-driven `catalog.js` and `main.js` modules rendering collections cleanly without heavy e-commerce database latency." },
-      { layer: "Asset Delivery", detail: "Cache-busted CSS/JS bundles and optimized product media served behind Hostinger CDN (`hcdn`)." },
-      { layer: "Conversion Flow", detail: "Built for fast mobile browsing in local Indian cellular networks with direct retail & wholesale inquiry paths." }
+      { layer: "Catalog Engine", detail: "Data-driven catalog.js and main.js modules rendering collections cleanly without heavy e-commerce database latency." },
+      { layer: "Asset Delivery", detail: "Cache-busted CSS/JS bundles and optimized product media served behind Hostinger CDN." },
+      { layer: "Conversion Flow", detail: "Built for fast mobile browsing on cellular connections with direct retail & wholesale inquiry paths." }
     ]
   },
   {
@@ -122,7 +123,7 @@ const PROJECTS = [
       "Artist curation and live event booking website for a Mumbai entertainment agency managing singers, live bands, DJs, and celebrity talent.",
     stack: ["WordPress 7", "PHP 8.3", "Astra Theme", "Elementor", "WooCommerce", "Chaty"],
     architecture: [
-      { layer: "CMS & Builder", detail: "WordPress 7 on PHP 8.3 with Astra + Elementor external CSS print method and font-display swap for faster Core Web Vitals." },
+      { layer: "CMS & Builder", detail: "WordPress 7 on PHP 8.3 with Astra + Elementor external CSS print method and font-display swap for Core Web Vitals." },
       { layer: "Lead Capture", detail: "Chaty floating multi-channel widget routing event inquiries straight to WhatsApp and booking desks." },
       { layer: "Extensibility", detail: "WooCommerce-ready foundation for structured talent packages and booking deposits." }
     ]
@@ -192,14 +193,79 @@ const GITHUB_FALLBACK = [
   }
 ];
 
+const WORKFLOW_STAGES = [
+  {
+    kicker: "Stage 01 — Architecture First",
+    title: "System Blueprint Before Syntax",
+    summary: "Every project starts with clear boundaries: user journey, database schema, CMS vs. custom framework tradeoffs, and hosting footprint.",
+    points: [
+      "Choose the right tool: WordPress + Elementor for client self-editing, Next.js for SEO + SaaS logic, or static HTML/JS for zero-latency B2B catalogs.",
+      "Map entity relationships (e.g., GST slabs, batch expiry, Schedule H logs) before writing UI code.",
+      "Design mobile-first layouts and Core Web Vitals budgets upfront."
+    ]
+  },
+  {
+    kicker: "Stage 02 — Prompt-Driven Speed",
+    title: "AI-Assisted Modular Engineering",
+    summary: "Instead of spending hours typing repetitive boilerplate, I direct GPT, Claude, and Gemini with strict architectural specs—then inspect and test everything live.",
+    points: [
+      "Break features into clean components, API contracts, and edge-case checks.",
+      "Review generated code for responsiveness, state bugs, and clean semantics.",
+      "Ship production updates to Vercel or Hostinger in days rather than weeks."
+    ]
+  },
+  {
+    kicker: "Stage 03 — Systems to Analytics",
+    title: "Connecting Web Apps to Data Pipelines",
+    summary: "Through ongoing study in Data Engineering, Data Science & Data Analytics, I am bridging front-end applications with structured SQL models and ETL reporting.",
+    points: [
+      "Extract operational events from billing apps, forms, and Google Analytics.",
+      "Transform & normalize records using SQL and Python (Pandas) for clean reporting.",
+      "Turn raw retail & campaign logs into clear KPIs for decision-makers."
+    ]
+  },
+  {
+    kicker: "Stage 04 — Conversion & Rigor",
+    title: "Growth Execution & Regulatory Discipline",
+    summary: "Four years running a retail pharmacy alongside digital marketing execution taught me how to balance speed with audit-ready accuracy.",
+    points: [
+      "Technical & on-page SEO: schema markup, canonical URLs, fast CDN assets, and clear CTAs.",
+      "WhatsApp, Forminator, and CRM lead-routing built for real client conversion.",
+      "Compliance mindset shaped by GST accounting and upcoming PCI West Bengal pharmacist registration."
+    ]
+  }
+];
+
 const gridEl = document.getElementById("projectsGrid");
 const ghGridEl = document.getElementById("githubGrid");
 const ghSyncEl = document.getElementById("ghSyncStatus");
 const searchInput = document.getElementById("searchInput");
 const filterTabs = document.querySelectorAll(".tab");
+const wfTabs = document.querySelectorAll(".wf-tab");
+const wfPanel = document.getElementById("workflowPanel");
+const toastEl = document.getElementById("toast");
 
 let activeFilter = "all";
 let searchQuery = "";
+let toastTimer = null;
+
+function showToast(msg) {
+  toastEl.textContent = msg;
+  toastEl.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => {
+    toastEl.hidden = true;
+  }, 2400);
+}
+
+async function copyText(text, label) {
+  try {
+    await navigator.clipboard.writeText(text);
+    showToast(`Copied ${label}: ${text}`);
+  } catch {
+    showToast(text);
+  }
+}
 
 function renderProjects() {
   const q = searchQuery.trim().toLowerCase();
@@ -216,9 +282,10 @@ function renderProjects() {
   }
 
   gridEl.innerHTML = filtered
-    .map(
-      (p) => `
-      <article class="project-card">
+    .map((p) => {
+      const isFeatured = p.featured && activeFilter === "all" && !q;
+      return `
+      <article class="project-card spotlight-card${isFeatured ? " featured" : ""}">
         <div>
           <div class="card-top">
             <span class="domain-pill">${p.domain}</span>
@@ -238,8 +305,8 @@ function renderProjects() {
           </div>
         </div>
       </article>
-    `
-    )
+    `;
+    })
     .join("");
 }
 
@@ -247,7 +314,7 @@ function renderGithub(repos) {
   ghGridEl.innerHTML = repos
     .map(
       (r) => `
-      <a href="${r.html_url}" target="_blank" rel="noopener" class="gh-card">
+      <a href="${r.html_url}" target="_blank" rel="noopener" class="gh-card spotlight-card">
         <div>
           <div class="gh-head">
             <span class="gh-name">${r.name}</span>
@@ -285,13 +352,27 @@ async function syncGithub() {
       .slice(0, 6);
     if (picked.length) {
       renderGithub(picked);
-      ghSyncEl.textContent = `Synced live (${data.length} public repos)`;
+      ghSyncEl.textContent = `Synced live (${data.length} repos)`;
     } else {
-      ghSyncEl.textContent = "Curated @danishgitt showcase";
+      ghSyncEl.textContent = "Curated @danishgitt lab";
     }
   } catch {
-    ghSyncEl.textContent = "Curated @danishgitt showcase";
+    ghSyncEl.textContent = "Curated @danishgitt lab";
   }
+}
+
+function renderWorkflowStage(index) {
+  const s = WORKFLOW_STAGES[index] || WORKFLOW_STAGES[0];
+  wfPanel.innerHTML = `
+    <div>
+      <span class="eyebrow">${s.kicker}</span>
+      <h3>${s.title}</h3>
+      <p style="margin-top:0.45rem;">${s.summary}</p>
+    </div>
+    <ul class="wf-points">
+      ${s.points.map((pt) => `<li>${pt}</li>`).join("")}
+    </ul>
+  `;
 }
 
 // Modal handling
@@ -303,11 +384,15 @@ const modalStack = document.getElementById("modalStack");
 const modalMechanism = document.getElementById("modalMechanism");
 const modalLiveLink = document.getElementById("modalLiveLink");
 const modalRepoLink = document.getElementById("modalRepoLink");
+const modalCopyUrlBtn = document.getElementById("modalCopyUrlBtn");
 const closeModalBtn = document.getElementById("closeModalBtn");
+
+let currentModalUrl = "";
 
 function openArchitectureModal(projectId) {
   const p = PROJECTS.find((item) => item.id === projectId);
   if (!p) return;
+  currentModalUrl = p.url;
   modalCategory.textContent = `${p.status}  •  ${p.domain}`;
   modalTitle.textContent = p.title;
   modalSummary.textContent = p.summary;
@@ -343,11 +428,19 @@ gridEl.addEventListener("click", (e) => {
   if (btn) openArchitectureModal(btn.getAttribute("data-inspect"));
 });
 closeModalBtn.addEventListener("click", closeModal);
+modalCopyUrlBtn.addEventListener("click", () => copyText(currentModalUrl, "URL"));
 modal.addEventListener("click", (e) => {
   if (e.target === modal) closeModal();
 });
+
+// Keyboard shortcuts (/ to search, Esc to close modal)
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && !modal.hidden) closeModal();
+  if (e.key === "Escape" && !modal.hidden) {
+    closeModal();
+  } else if (e.key === "/" && document.activeElement !== searchInput && modal.hidden) {
+    e.preventDefault();
+    searchInput.focus();
+  }
 });
 
 // Filters & search
@@ -364,6 +457,15 @@ searchInput.addEventListener("input", (e) => {
   renderProjects();
 });
 
+// Workflow interactive tabs
+wfTabs.forEach((tab) => {
+  tab.addEventListener("click", () => {
+    wfTabs.forEach((t) => t.classList.remove("active"));
+    tab.classList.add("active");
+    renderWorkflowStage(Number(tab.getAttribute("data-stage")));
+  });
+});
+
 // Theme toggle
 const themeToggle = document.getElementById("themeToggle");
 const themeIcon = document.getElementById("themeIcon");
@@ -374,19 +476,31 @@ themeToggle.addEventListener("click", () => {
   themeIcon.textContent = next === "dark" ? "☀" : "☾";
 });
 
-// Copy email
-const copyEmailBtn = document.getElementById("copyEmailBtn");
-copyEmailBtn.addEventListener("click", async () => {
-  try {
-    await navigator.clipboard.writeText("dnsh00786@gmail.com");
-    copyEmailBtn.textContent = "Copied: dnsh00786@gmail.com";
-    setTimeout(() => {
-      copyEmailBtn.textContent = "Copy Email Address";
-    }, 2200);
-  } catch {
-    copyEmailBtn.textContent = "dnsh00786@gmail.com";
-  }
+// Copy email buttons
+document.getElementById("copyEmailBtn").addEventListener("click", () => copyText("dnsh00786@gmail.com", "Email"));
+document.getElementById("heroCopyEmail").addEventListener("click", () => copyText("dnsh00786@gmail.com", "Email"));
+
+// Scroll progress hairline
+const scrollProgress = document.getElementById("scrollProgress");
+window.addEventListener(
+  "scroll",
+  () => {
+    const doc = document.documentElement;
+    const max = doc.scrollHeight - doc.clientHeight;
+    scrollProgress.style.width = max > 0 ? `${(doc.scrollTop / max) * 100}%` : "0%";
+  },
+  { passive: true }
+);
+
+// Cursor spotlight tracking (desktop pointer only)
+document.addEventListener("pointermove", (e) => {
+  const card = e.target.closest(".spotlight-card");
+  if (!card) return;
+  const rect = card.getBoundingClientRect();
+  card.style.setProperty("--mx", `${e.clientX - rect.left}px`);
+  card.style.setProperty("--my", `${e.clientY - rect.top}px`);
 });
 
 renderProjects();
+renderWorkflowStage(0);
 syncGithub();
