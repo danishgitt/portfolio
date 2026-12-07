@@ -145,6 +145,60 @@ const PROJECTS = [
       { layer: "Lead & RFQ Forms", detail: "Forminator validation + Select2 dropdowns capturing structured project RFQs cleanly." },
       { layer: "Presentation", detail: "Smart Slider 3 + Elementor modular sections tailored for non-technical client handoff and editing." }
     ]
+  },
+  {
+    id: "nexterainterior",
+    title: "NextEra Interiors — Residential & Commercial Design Studio",
+    domain: "nexterainterior.co.in",
+    url: "https://nexterainterior.co.in/",
+    repo: null,
+    category: "wordpress",
+    status: "Live Production",
+    statusType: "live",
+    summary:
+      "Full-service interior design showcase covering modular kitchens, bedrooms, kids' rooms, false ceilings, and living/dining spaces with multi-channel consultation capture.",
+    stack: ["WordPress 6.9", "PHP 8.3", "LiteSpeed", "Astra", "Elementor Pro", "ElementsKit", "Forminator", "Popup Maker", "Chaty"],
+    architecture: [
+      { layer: "Server & CMS", detail: "WordPress 6.9 on PHP 8.3 with LiteSpeed Cache and Astra minified stylesheets for fast visual portfolio delivery." },
+      { layer: "Page Builder", detail: "Elementor Pro + ElementsKit modular sections showcasing modular kitchens, bedrooms, false ceilings, and living/dining services." },
+      { layer: "Lead & Consultation Flow", detail: "Forminator inquiry forms, Popup Maker modals, and Chaty floating call/WhatsApp routing capturing residential and commercial design leads." }
+    ]
+  },
+  {
+    id: "biswakarmaengineering",
+    title: "Biswakarma Engineering Corporation — Plastic & Packaging Machinery",
+    domain: "biswakarmaengineering.com",
+    url: "https://biswakarmaengineering.com/",
+    repo: null,
+    category: "wordpress",
+    status: "Live Production",
+    statusType: "live",
+    summary:
+      "B2B manufacturing and export catalog for automatic bag sealing & cutting machines, PP/HM extruders, pouch-making lines, and biodegradable carry-bag machinery.",
+    stack: ["WordPress 6.9", "PHP 8.3", "LiteSpeed", "Astra", "Elementor Pro", "ElementsKit", "Smart Slider 3", "Chaty"],
+    architecture: [
+      { layer: "Server & CMS", detail: "WordPress 6.9 on PHP 8.3 with LiteSpeed Cache and Astra theme delivering fast domestic and export B2B catalog browsing." },
+      { layer: "Visual Presentation", detail: "Smart Slider 3 hero showcases paired with Elementor Pro + ElementsKit product grids and Swiper carousels for industrial machinery." },
+      { layer: "Quote & Support Routing", detail: "Dedicated Quote / Order Now inquiry funnels and Chaty floating widget connecting buyers directly to sales and after-sales support." }
+    ]
+  },
+  {
+    id: "bbfw",
+    title: "Budge Budge Fabricating Works (BBFW) — Industrial Tanks & Fabrication",
+    domain: "bbfw.co.in",
+    url: "https://bbfw.co.in/",
+    repo: null,
+    category: "wordpress",
+    status: "Live Production",
+    statusType: "live",
+    summary:
+      "Corporate and SEO-targeted web portal for a Kolkata metal fabricator established in 1943, manufacturing custom MS storage tanks, fuel/chemical tankers, trailers, and tipper bodies.",
+    stack: ["WordPress 7", "PHP 8.3", "Hostinger CDN", "Astra", "Elementor Pro", "ElementsKit", "Forminator", "Popup Maker", "Chaty"],
+    architecture: [
+      { layer: "CMS & Edge Delivery", detail: "WordPress 7 on PHP 8.3 behind Hostinger CDN with Astra minified styles for fast nationwide B2B discovery." },
+      { layer: "Industrial SEO", detail: "Targeted semantic headings and meta architecture ('Storage Tank Manufacturer in Kolkata') driving organic industrial RFQ traffic." },
+      { layer: "Quote & Booking Funnels", detail: "Forminator RFQ forms with Select2 fields, Popup Maker booking modals, and Chaty call/WhatsApp triggers for instant quote capture." }
+    ]
   }
 ];
 
