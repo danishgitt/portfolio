@@ -20,40 +20,93 @@ const PROJECTS = [
     ]
   },
   {
-    id: "alvogrow",
-    title: "Alvo Grow — Enterprise Services & Learning Hub",
-    domain: "alvogrow-web.vercel.app",
-    url: "https://alvogrow-web.vercel.app/",
+    id: "nexterainterior",
+    title: "NextEra Interiors — Residential & Commercial Design Studio",
+    domain: "nexterainterior.co.in",
+    url: "https://nexterainterior.co.in/",
     repo: null,
-    category: "webapp",
-    status: "Startup Build (Delayed for D.Pharm Exams)",
-    statusType: "hold",
+    category: "wordpress",
+    status: "Live Production",
+    statusType: "live",
     summary:
-      "Multi-service enterprise & academic learning hub architected for a startup engagement; delivery was paused during my D.Pharm final exam cycle.",
-    stack: ["Next.js (App Router)", "React", "Server Components", "Vercel Edge"],
+      "Full-service interior design showcase covering modular kitchens, bedrooms, kids' rooms, false ceilings, and living/dining spaces with multi-channel consultation capture.",
+    stack: ["WordPress 6.9", "PHP 8.3", "LiteSpeed", "Astra", "Elementor Pro", "ElementsKit", "Forminator", "Popup Maker", "Chaty"],
     architecture: [
-      { layer: "Routing & Rendering", detail: "Next.js App Router architecture using React Server Components and RSC payload streaming." },
-      { layer: "Platform Scope", detail: "Structured to separate corporate service landing funnels from modular learning pathways." },
-      { layer: "Status Context", detail: "Paused mid-build due to D.Pharm board exam schedule; core app shell and routing live on Vercel." }
+      { layer: "Server & CMS", detail: "WordPress 6.9 on PHP 8.3 with LiteSpeed Cache and Astra minified stylesheets for fast visual portfolio delivery." },
+      { layer: "Page Builder", detail: "Elementor Pro + ElementsKit modular sections showcasing modular kitchens, bedrooms, false ceilings, and living/dining services." },
+      { layer: "Lead & Consultation Flow", detail: "Forminator inquiry forms, Popup Maker modals, and Chaty floating call/WhatsApp routing capturing residential and commercial design leads." }
     ]
   },
   {
-    id: "calcuttanode",
-    title: "Calcutta Node — IT Services & Growth Agency Portal",
-    domain: "calcuttanode.vercel.app",
-    url: "https://calcuttanode.vercel.app/",
-    repo: "https://github.com/danishgitt/calcuttanode",
-    category: "webapp",
-    status: "Planned Startup (On Hold)",
-    statusType: "hold",
+    id: "biswakarmaengineering",
+    title: "Biswakarma Engineering Corporation — Plastic & Packaging Machinery",
+    domain: "biswakarmaengineering.com",
+    url: "https://biswakarmaengineering.com/",
+    repo: null,
+    category: "wordpress",
+    status: "Live Production",
+    statusType: "live",
     summary:
-      "Planned agency storefront & service portal for SMBs covering remote IT support, web engineering, UI/UX design, and digital growth retainers.",
-    stack: ["React", "Vite", "Google Identity Services", "Modern CSS", "Vercel"],
+      "B2B manufacturing and export catalog for automatic bag sealing & cutting machines, PP/HM extruders, pouch-making lines, and biodegradable carry-bag machinery.",
+    stack: ["WordPress 6.9", "PHP 8.3", "LiteSpeed", "Astra", "Elementor Pro", "ElementsKit", "Smart Slider 3", "Chaty"],
     architecture: [
-      { layer: "Frontend SPA", detail: "Vite-bundled React application with custom typography (Space Grotesk, Inter, JetBrains Mono) and PWA manifest." },
-      { layer: "Authentication", detail: "Google Identity Services (GSI) client integration for low-friction user sign-in." },
-      { layer: "Status Context", detail: "Planned agency initiative currently on hold while focusing on full-time delivery and PCI completion." },
-      { layer: "Why This Stack", detail: "Vite + React keeps bundle sizes lean and instant-loading for B2B lead conversion." }
+      { layer: "Server & CMS", detail: "WordPress 6.9 on PHP 8.3 with LiteSpeed Cache and Astra theme delivering fast domestic and export B2B catalog browsing." },
+      { layer: "Visual Presentation", detail: "Smart Slider 3 hero showcases paired with Elementor Pro + ElementsKit product grids and Swiper carousels for industrial machinery." },
+      { layer: "Quote & Support Routing", detail: "Dedicated Quote / Order Now inquiry funnels and Chaty floating widget connecting buyers directly to sales and after-sales support." }
+    ]
+  },
+  {
+    id: "bbfw",
+    title: "Budge Budge Fabricating Works (BBFW) — Industrial Tanks & Fabrication",
+    domain: "bbfw.co.in",
+    url: "https://bbfw.co.in/",
+    repo: null,
+    category: "wordpress",
+    status: "Live Production",
+    statusType: "live",
+    summary:
+      "Corporate and SEO-targeted web portal for a Kolkata metal fabricator established in 1943, manufacturing custom MS storage tanks, fuel/chemical tankers, trailers, and tipper bodies.",
+    stack: ["WordPress 7", "PHP 8.3", "Hostinger CDN", "Astra", "Elementor Pro", "ElementsKit", "Forminator", "Popup Maker", "Chaty"],
+    architecture: [
+      { layer: "CMS & Edge Delivery", detail: "WordPress 7 on PHP 8.3 behind Hostinger CDN with Astra minified styles for fast nationwide B2B discovery." },
+      { layer: "Industrial SEO", detail: "Targeted semantic headings and meta architecture ('Storage Tank Manufacturer in Kolkata') driving organic industrial RFQ traffic." },
+      { layer: "Quote & Booking Funnels", detail: "Forminator RFQ forms with Select2 fields, Popup Maker booking modals, and Chaty call/WhatsApp triggers for instant quote capture." }
+    ]
+  },
+  {
+    id: "epcengg",
+    title: "EPC Engineering — Turnkey Industrial Portal",
+    domain: "epcengg.com",
+    url: "https://epcengg.com/",
+    repo: null,
+    category: "wordpress",
+    status: "Live Production",
+    statusType: "live",
+    summary:
+      "Corporate website for an MSME-registered turnkey industrial engineering firm covering mechanical, electrical, structural, and pollution-control works.",
+    stack: ["WordPress 7", "PHP 8.3", "LiteSpeed", "Astra", "Elementor", "Forminator", "Smart Slider 3"],
+    architecture: [
+      { layer: "Server & Caching", detail: "LiteSpeed web server with PHP 8.3 and Astra minified styles for fast B2B page loads." },
+      { layer: "Lead & RFQ Forms", detail: "Forminator validation + Select2 dropdowns capturing structured project RFQs cleanly." },
+      { layer: "Presentation", detail: "Smart Slider 3 + Elementor modular sections tailored for non-technical client handoff and editing." }
+    ]
+  },
+  {
+    id: "cinecrest",
+    title: "Cinecrest Artist Management — Talent Booking Agency",
+    domain: "cinecrestartist.com",
+    url: "https://cinecrestartist.com/",
+    repo: null,
+    category: "wordpress",
+    status: "Live Production",
+    statusType: "live",
+    summary:
+      "Artist curation and live event booking website for a Mumbai entertainment agency managing singers, live bands, DJs, and celebrity talent.",
+    stack: ["WordPress 7", "PHP 8.3", "Astra Theme", "Elementor", "WooCommerce", "Chaty"],
+    architecture: [
+      { layer: "CMS & Builder", detail: "WordPress 7 on PHP 8.3 with Astra + Elementor external CSS print method and font-display swap for Core Web Vitals." },
+      { layer: "Lead Capture", detail: "Chaty floating multi-channel widget routing event inquiries straight to WhatsApp and booking desks." },
+      { layer: "Extensibility", detail: "WooCommerce-ready foundation for structured talent packages and booking deposits." }
     ]
   },
   {
@@ -111,93 +164,38 @@ const PROJECTS = [
     ]
   },
   {
-    id: "cinecrest",
-    title: "Cinecrest Artist Management — Talent Booking Agency",
-    domain: "cinecrestartist.com",
-    url: "https://cinecrestartist.com/",
-    repo: null,
-    category: "wordpress",
-    status: "Live Production",
+    id: "calcuttanode",
+    title: "Calcutta Node — IT Services & Growth Agency Portal",
+    domain: "calcuttanode.vercel.app",
+    url: "https://calcuttanode.vercel.app/",
+    repo: "https://github.com/danishgitt/calcuttanode",
+    category: "webapp",
+    status: "Live Agency Portal",
     statusType: "live",
     summary:
-      "Artist curation and live event booking website for a Mumbai entertainment agency managing singers, live bands, DJs, and celebrity talent.",
-    stack: ["WordPress 7", "PHP 8.3", "Astra Theme", "Elementor", "WooCommerce", "Chaty"],
+      "Agency storefront & service portal for SMBs covering remote IT support, custom web engineering, UI/UX design, and digital growth retainers.",
+    stack: ["React", "Vite", "Google Identity Services", "Modern CSS", "Vercel"],
     architecture: [
-      { layer: "CMS & Builder", detail: "WordPress 7 on PHP 8.3 with Astra + Elementor external CSS print method and font-display swap for Core Web Vitals." },
-      { layer: "Lead Capture", detail: "Chaty floating multi-channel widget routing event inquiries straight to WhatsApp and booking desks." },
-      { layer: "Extensibility", detail: "WooCommerce-ready foundation for structured talent packages and booking deposits." }
+      { layer: "Frontend SPA", detail: "Vite-bundled React application with custom typography (Space Grotesk, Inter, JetBrains Mono) and PWA manifest." },
+      { layer: "Authentication", detail: "Google Identity Services (GSI) client integration for low-friction user sign-in." },
+      { layer: "Why This Stack", detail: "Vite + React keeps bundle sizes lean and instant-loading for B2B lead conversion." }
     ]
   },
   {
-    id: "epcengg",
-    title: "EPC Engineering — Turnkey Industrial Portal",
-    domain: "epcengg.com",
-    url: "https://epcengg.com/",
+    id: "alvogrow",
+    title: "Alvo Grow — Enterprise Services & Learning Hub",
+    domain: "alvogrow-web.vercel.app",
+    url: "https://alvogrow-web.vercel.app/",
     repo: null,
-    category: "wordpress",
-    status: "Live Production",
+    category: "webapp",
+    status: "Live Architecture Build",
     statusType: "live",
     summary:
-      "Corporate website for an MSME-registered turnkey industrial engineering firm covering mechanical, electrical, structural, and pollution-control works.",
-    stack: ["WordPress 7", "PHP 8.3", "LiteSpeed", "Astra", "Elementor", "Forminator", "Smart Slider 3"],
+      "Multi-service enterprise & academic learning hub structured with Next.js App Router and React Server Components.",
+    stack: ["Next.js (App Router)", "React", "Server Components", "Vercel Edge"],
     architecture: [
-      { layer: "Server & Caching", detail: "LiteSpeed web server with PHP 8.3 and Astra minified styles for fast B2B page loads." },
-      { layer: "Lead & RFQ Forms", detail: "Forminator validation + Select2 dropdowns capturing structured project RFQs cleanly." },
-      { layer: "Presentation", detail: "Smart Slider 3 + Elementor modular sections tailored for non-technical client handoff and editing." }
-    ]
-  },
-  {
-    id: "nexterainterior",
-    title: "NextEra Interiors — Residential & Commercial Design Studio",
-    domain: "nexterainterior.co.in",
-    url: "https://nexterainterior.co.in/",
-    repo: null,
-    category: "wordpress",
-    status: "Live Production",
-    statusType: "live",
-    summary:
-      "Full-service interior design showcase covering modular kitchens, bedrooms, kids' rooms, false ceilings, and living/dining spaces with multi-channel consultation capture.",
-    stack: ["WordPress 6.9", "PHP 8.3", "LiteSpeed", "Astra", "Elementor Pro", "ElementsKit", "Forminator", "Popup Maker", "Chaty"],
-    architecture: [
-      { layer: "Server & CMS", detail: "WordPress 6.9 on PHP 8.3 with LiteSpeed Cache and Astra minified stylesheets for fast visual portfolio delivery." },
-      { layer: "Page Builder", detail: "Elementor Pro + ElementsKit modular sections showcasing modular kitchens, bedrooms, false ceilings, and living/dining services." },
-      { layer: "Lead & Consultation Flow", detail: "Forminator inquiry forms, Popup Maker modals, and Chaty floating call/WhatsApp routing capturing residential and commercial design leads." }
-    ]
-  },
-  {
-    id: "biswakarmaengineering",
-    title: "Biswakarma Engineering Corporation — Plastic & Packaging Machinery",
-    domain: "biswakarmaengineering.com",
-    url: "https://biswakarmaengineering.com/",
-    repo: null,
-    category: "wordpress",
-    status: "Live Production",
-    statusType: "live",
-    summary:
-      "B2B manufacturing and export catalog for automatic bag sealing & cutting machines, PP/HM extruders, pouch-making lines, and biodegradable carry-bag machinery.",
-    stack: ["WordPress 6.9", "PHP 8.3", "LiteSpeed", "Astra", "Elementor Pro", "ElementsKit", "Smart Slider 3", "Chaty"],
-    architecture: [
-      { layer: "Server & CMS", detail: "WordPress 6.9 on PHP 8.3 with LiteSpeed Cache and Astra theme delivering fast domestic and export B2B catalog browsing." },
-      { layer: "Visual Presentation", detail: "Smart Slider 3 hero showcases paired with Elementor Pro + ElementsKit product grids and Swiper carousels for industrial machinery." },
-      { layer: "Quote & Support Routing", detail: "Dedicated Quote / Order Now inquiry funnels and Chaty floating widget connecting buyers directly to sales and after-sales support." }
-    ]
-  },
-  {
-    id: "bbfw",
-    title: "Budge Budge Fabricating Works (BBFW) — Industrial Tanks & Fabrication",
-    domain: "bbfw.co.in",
-    url: "https://bbfw.co.in/",
-    repo: null,
-    category: "wordpress",
-    status: "Live Production",
-    statusType: "live",
-    summary:
-      "Corporate and SEO-targeted web portal for a Kolkata metal fabricator established in 1943, manufacturing custom MS storage tanks, fuel/chemical tankers, trailers, and tipper bodies.",
-    stack: ["WordPress 7", "PHP 8.3", "Hostinger CDN", "Astra", "Elementor Pro", "ElementsKit", "Forminator", "Popup Maker", "Chaty"],
-    architecture: [
-      { layer: "CMS & Edge Delivery", detail: "WordPress 7 on PHP 8.3 behind Hostinger CDN with Astra minified styles for fast nationwide B2B discovery." },
-      { layer: "Industrial SEO", detail: "Targeted semantic headings and meta architecture ('Storage Tank Manufacturer in Kolkata') driving organic industrial RFQ traffic." },
-      { layer: "Quote & Booking Funnels", detail: "Forminator RFQ forms with Select2 fields, Popup Maker booking modals, and Chaty call/WhatsApp triggers for instant quote capture." }
+      { layer: "Routing & Rendering", detail: "Next.js App Router architecture using React Server Components and RSC payload streaming." },
+      { layer: "Platform Scope", detail: "Structured to separate corporate service landing funnels from modular learning pathways." }
     ]
   }
 ];
@@ -259,33 +257,33 @@ const WORKFLOW_STAGES = [
     ]
   },
   {
-    kicker: "Stage 02 — Prompt-Driven Speed",
-    title: "AI-Assisted Modular Engineering",
-    summary: "Instead of spending hours typing repetitive boilerplate, I direct GPT, Claude, and Gemini with strict architectural specs—then inspect and test everything live.",
+    kicker: "Stage 02 — Accelerated Engineering",
+    title: "AI-Accelerated Modular Delivery",
+    summary: "I direct GPT, Claude, and Gemini with strict architectural specs—component boundaries, API contracts, and edge cases—then inspect, debug, and verify every build live.",
     points: [
-      "Break features into clean components, API contracts, and edge-case checks.",
-      "Review generated code for responsiveness, state bugs, and clean semantics.",
-      "Ship production updates to Vercel or Hostinger in days rather than weeks."
+      "Break features into modular components, REST endpoints, and schema validations.",
+      "Audit generated code for responsive breakpoints, state integrity, and clean semantics.",
+      "Ship production updates to Vercel or Hostinger CDN rapidly and reliably."
     ]
   },
   {
     kicker: "Stage 03 — Systems to Analytics",
     title: "Connecting Web Apps to Data Pipelines",
-    summary: "Through ongoing study in Data Engineering, Data Science & Data Analytics, I am bridging front-end applications with structured SQL models and ETL reporting.",
+    summary: "Combining B.Com commercial training with Data Engineering, Data Science & Data Analytics, I bridge front-end applications with structured SQL models and ETL reporting.",
     points: [
-      "Extract operational events from billing apps, forms, and Google Analytics.",
-      "Transform & normalize records using SQL and Python (Pandas) for clean reporting.",
-      "Turn raw retail & campaign logs into clear KPIs for decision-makers."
+      "Extract operational events from billing apps, RFQ forms, and Google Analytics.",
+      "Transform and normalize records using SQL and Python (Pandas) for clean reporting.",
+      "Turn raw retail and campaign logs into clear KPIs for decision-makers."
     ]
   },
   {
-    kicker: "Stage 04 — Conversion & Rigor",
+    kicker: "Stage 04 — Growth & Compliance",
     title: "Growth Execution & Regulatory Discipline",
-    summary: "Four years running a retail pharmacy alongside digital marketing execution taught me how to balance speed with audit-ready accuracy.",
+    summary: "Over five years running retail pharmacy and family business operations—alongside D.Pharm hospital training—shaped my balance between shipping speed and audit-ready accuracy.",
     points: [
       "Technical & on-page SEO: schema markup, canonical URLs, fast CDN assets, and clear CTAs.",
       "WhatsApp, Forminator, and CRM lead-routing built for real client conversion.",
-      "Compliance mindset shaped by GST accounting and upcoming PCI West Bengal pharmacist registration."
+      "Compliance discipline grounded in GST 2.0 accounting, Schedule H logs, and 2027 PCI pharmacist registration."
     ]
   }
 ];
