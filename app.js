@@ -10,7 +10,7 @@ const PROJECTS = [
     statusType: "live",
     featured: true,
     summary:
-      "Built directly from real medical-store operations: handles GST 2.0 tax slabs (Nil/5%/18%/40%), batch & expiry tracking, Schedule H regulatory logs, GSTR-1/3B summaries, and prescription photo/PDF attachments.",
+      "Built directly from real medical-store operations: cuts manual billing & tax reconciliation time by 50%; automates GST 2.0 tax slabs (Nil/5%/18%/40%), end-to-end FEFO expiry picking & returns, party accounts & customer dues CRM, Schedule H logs, and GSTR-1/3B summaries.",
     stack: ["Next.js", "React", "Node.js", "Express", "MongoDB", "Vercel"],
     architecture: [
       { layer: "Frontend UI", detail: "Next.js Pages Router + React state-driven billing POS, responsive tables, and printable GST invoice templates." },

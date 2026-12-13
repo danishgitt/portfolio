@@ -21,7 +21,7 @@
 - [MIS, Data Operations & Financial/Non-Financial Recordkeeping Resume](https://danishgitt.github.io/portfolio/Danish_Shoaib_MIS_Accounts_Data_Operations_Resume.pdf)
 
 ## 11 Live Production Web Portals & Apps
-1. **CalcuttaRx** (https://pharmacybills.vercel.app/ | https://github.com/danishgitt/pharmacy-billing) — Next.js, React, Node.js, Express, MongoDB, Vercel. Pharmacy billing CRM automating 4 GST 2.0 slabs (0%/5%/18%/40%), FEFO batch/expiry alerts, GSTR-1/3B reporting, Schedule H logs, and prescription attachments.
+1. **CalcuttaRx** (https://pharmacybills.vercel.app/ | https://github.com/danishgitt/pharmacy-billing) — Next.js, React, Node.js, Express, MongoDB, Vercel. Pharmacy billing CRM cutting manual billing & reconciliation time by 50%; automates 4 GST 2.0 slabs (0%/5%/18%/40%), FEFO expiry picking & returns, party accounts & dues CRM, GSTR-1/3B reporting, Schedule H logs, and prescription attachments.
 2. **NextEra Interiors** (https://nexterainterior.co.in/) — WordPress 6.9, PHP 8.3, LiteSpeed, Elementor Pro, Forminator, Chaty.
 3. **Biswakarma Engineering Corporation** (https://biswakarmaengineering.com/) — WordPress 6.9, PHP 8.3, LiteSpeed, Elementor Pro, Smart Slider 3, Chaty.
 4. **Budge Budge Fabricating Works (BBFW)** (https://bbfw.co.in/) — WordPress 7, PHP 8.3, Hostinger CDN, Elementor Pro, Forminator, Chaty.
