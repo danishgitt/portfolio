@@ -518,14 +518,99 @@ wfTabs.forEach((tab) => {
   });
 });
 
-// Theme toggle
+// Theme cycling: Obsidian Dark -> Midnight Night -> Daylight Studio
+const THEMES = [
+  { id: "dark", label: "Obsidian", icon: "◈" },
+  { id: "night", label: "Night", icon: "☾" },
+  { id: "light", label: "Daylight", icon: "☀" }
+];
 const themeToggle = document.getElementById("themeToggle");
 const themeIcon = document.getElementById("themeIcon");
+const themeLabel = document.getElementById("themeLabel");
+
+function applyTheme(themeId) {
+  const idx = THEMES.findIndex((t) => t.id === themeId);
+  const chosen = THEMES[idx >= 0 ? idx : 0];
+  document.documentElement.setAttribute("data-theme", chosen.id);
+  if (themeIcon) themeIcon.textContent = chosen.icon;
+  if (themeLabel) themeLabel.textContent = chosen.label;
+  try { localStorage.setItem("ds_portfolio_theme", chosen.id); } catch {}
+}
+
+let savedTheme = "dark";
+try { savedTheme = localStorage.getItem("ds_portfolio_theme") || "dark"; } catch {}
+applyTheme(savedTheme);
+
 themeToggle.addEventListener("click", () => {
-  const root = document.documentElement;
-  const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-  root.setAttribute("data-theme", next);
-  themeIcon.textContent = next === "dark" ? "☀" : "☾";
+  const cur = document.documentElement.getAttribute("data-theme") || "dark";
+  const nextIdx = (THEMES.findIndex((t) => t.id === cur) + 1) % THEMES.length;
+  applyTheme(THEMES[nextIdx].id);
+});
+
+// Interactive Vibe-Coder Console
+const CONSOLE_VIEWS = {
+  overview: {
+    cmd: "$ danish inspect --overview",
+    rows: [
+      ["Primary Track", "App & Full-Stack Web Dev (Next.js / MERN / WP)"],
+      ["Secondary Track", "MIS, Financial & Non-Financial Recordkeeping"],
+      ["AI & Cloud Lab", "LLM/RAG Pipelines, MCP, n8n, Docker & K8s"],
+      ["Design & Growth", "AI Image/Video Gen, Figma, Canva, Technical SEO"],
+      ["Availability", "Exams Done • ~2 Mo Hospital Training • Relocate Ready"]
+    ]
+  },
+  ai: {
+    cmd: "$ danish inspect --ai-rag --cloud",
+    rows: [
+      ["AI Orchestration", "Multi-Model (GPT, Claude, Gemini) + Prompt Specs"],
+      ["RAG & Agents", "LLM/RAG Pipelines, MCP Tools, AI-FreeModels"],
+      ["Workflow Engine", "n8n-automation-templates (100+ Workflows)"],
+      ["Containers (Lab)", "Docker & Kubernetes Foundational Deployments"],
+      ["Creative AI", "Python + Gemini + Azure TTS Video & Graphics Gen"]
+    ]
+  },
+  mis: {
+    cmd: "$ danish inspect --mis-data --commerce",
+    rows: [
+      ["Degree & Ops", "B.Com + 5+ Yrs Retail & Family Business Ops"],
+      ["Financial Records", "Cash/Credit Ledgers, Reconciliation, GST 2.0"],
+      ["Compliance Logs", "GSTR-1/3B Summaries, FEFO, Schedule H Registers"],
+      ["Analytics Stack", "Excel KPI Dashboards, SQL, Python (Pandas/NumPy)"],
+      ["Custom System", "CalcuttaRx MERN CRM (pharmacybills.vercel.app)"]
+    ]
+  },
+  status: {
+    cmd: "$ danish status --timeline --relocation",
+    rows: [
+      ["D.Pharm Exams", "Completed (Passed Final Exams)"],
+      ["Hospital Training", "~2 Months Remaining (Active)"],
+      ["Retail Store Ops", "Transitioned to Younger Brother / Family Team"],
+      ["PCI Registration", "Expected 2027 (Attachable to Owned Pharmacy)"],
+      ["Work Mode", "Full-Time Ready • Relocation & Global Remote"]
+    ]
+  }
+};
+
+const vibeConsole = document.getElementById("vibeConsole");
+const consoleBtns = document.querySelectorAll(".console-btn");
+
+function renderConsole(key) {
+  if (!vibeConsole) return;
+  const view = CONSOLE_VIEWS[key] || CONSOLE_VIEWS.overview;
+  vibeConsole.innerHTML = `
+    <div class="console-line-cmd">${view.cmd}</div>
+    <div class="console-kv">
+      ${view.rows.map(([k, v]) => `<div><span>${k}</span><strong>${v}</strong></div>`).join("")}
+    </div>
+  `;
+}
+
+consoleBtns.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    consoleBtns.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderConsole(btn.getAttribute("data-console"));
+  });
 });
 
 // Copy email buttons

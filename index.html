@@ -40,7 +40,7 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -56,14 +56,16 @@
         <span class="brand-text">Danish Shoaib</span>
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#capabilities">Capabilities</a>
         <a href="#work">Selected Work</a>
         <a href="#github">GitHub Lab</a>
         <a href="#architecture">Workflow</a>
         <a href="#credentials">Background</a>
       </nav>
       <div class="topbar-actions">
-        <button id="themeToggle" class="btn-icon" type="button" aria-label="Toggle color theme" title="Switch Alabaster / Obsidian theme">
-          <span id="themeIcon">☀</span>
+        <button id="themeToggle" class="theme-pill" type="button" aria-label="Cycle Dark, Night, and Daylight theme" title="Switch Obsidian / Night / Daylight theme">
+          <span id="themeIcon">◈</span>
+          <span id="themeLabel">Obsidian</span>
         </button>
         <a href="./Danish_Shoaib_Resume.pdf" class="btn btn-primary btn-sm" download>Resume PDF</a>
       </div>
@@ -95,28 +97,26 @@
           </div>
         </div>
 
-        <!-- Executive Snapshot Panel -->
-        <aside class="hero-aside spotlight-card" aria-label="Executive Snapshot">
+        <!-- Futuristic Interactive Vibe-Coder Command Console -->
+        <aside class="hero-aside spotlight-card" aria-label="Interactive Systems Command Console">
           <div class="aside-head">
-            <span class="eyebrow">System Snapshot</span>
-            <span class="live-chip">11 Live Deployments</span>
+            <span class="eyebrow">System Telemetry Console</span>
+            <span class="live-chip">11 Live Deployments &bull; Full-Time Ready</span>
           </div>
-          <div class="snapshot-list">
-            <div class="snap-row">
-              <span>Primary Stack</span>
-              <strong>Next.js, React, WordPress, Node, MongoDB</strong>
-            </div>
-            <div class="snap-row">
-              <span>Execution Model</span>
-              <strong>Systems Architecture + AI-Accelerated Delivery</strong>
-            </div>
-            <div class="snap-row">
-              <span>Analytics &amp; Business</span>
-              <strong>SQL, Python, ETL &bull; B.Com + 5+ Yrs Retail Ops</strong>
-            </div>
-            <div class="snap-row">
-              <span>Healthcare Credential</span>
-              <strong>D.Pharm (Hospital Training) &bull; PCI Reg. 2027</strong>
+          <div class="console-tabs" role="tablist" aria-label="System inspection commands">
+            <button class="console-btn active" data-console="overview" type="button">system --overview</button>
+            <button class="console-btn" data-console="ai" type="button">stack --ai-rag</button>
+            <button class="console-btn" data-console="mis" type="button">ops --mis-data</button>
+            <button class="console-btn" data-console="status" type="button">status --ready</button>
+          </div>
+          <div id="vibeConsole" class="console-screen" aria-live="polite">
+            <div class="console-line-cmd">$ danish inspect --overview</div>
+            <div class="console-kv">
+              <div><span>Primary Track</span><strong>App &amp; Full-Stack Web Dev (Next.js / MERN / WP)</strong></div>
+              <div><span>Secondary Track</span><strong>MIS, Financial &amp; Non-Financial Recordkeeping</strong></div>
+              <div><span>AI &amp; Cloud Lab</span><strong>LLM/RAG Pipelines, MCP, n8n, Docker &amp; K8s</strong></div>
+              <div><span>Design &amp; Growth</span><strong>AI Image/Video Gen, Figma, Canva, Technical SEO</strong></div>
+              <div><span>Availability</span><strong>Exams Done &bull; ~2 Mo Hospital Training &bull; Relocate Ready</strong></div>
             </div>
           </div>
           <div class="aside-foot">
@@ -134,20 +134,65 @@
           <span class="stat-sub">SaaS CRM, B2B Industrial, Fashion &amp; CMS</span>
         </div>
         <div class="stat-card spotlight-card">
-          <span class="stat-kicker">Build Philosophy</span>
+          <span class="stat-kicker">Vibe-Code Architecture</span>
           <strong class="stat-val">Systems First</strong>
-          <span class="stat-sub">Schemas, APIs &amp; AI-accelerated engineering</span>
+          <span class="stat-sub">LLM/RAG, MCP, Docker, K8s &amp; AI Design</span>
         </div>
         <div class="stat-card spotlight-card">
-          <span class="stat-kicker">Analytics &amp; ETL</span>
+          <span class="stat-kicker">Analytics &amp; MIS</span>
           <strong class="stat-val">SQL &amp; Python</strong>
-          <span class="stat-sub">Connecting web apps to BI pipelines</span>
+          <span class="stat-sub">Financial/Non-Financial Ops &amp; GSTR 1/3B</span>
         </div>
         <div class="stat-card spotlight-card">
-          <span class="stat-kicker">Domain Discipline</span>
+          <span class="stat-kicker">Availability &amp; License</span>
           <strong class="stat-val">PCI Reg. 2027</strong>
-          <span class="stat-sub">Hospital training, GST 2.0 &amp; 5+ yrs retail ops</span>
+          <span class="stat-sub">Exams finished; ~2 mo training; store handed over</span>
         </div>
+      </div>
+    </section>
+
+    <!-- Core Capability Matrix -->
+    <section id="capabilities" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Multi-Disciplinary Matrix</span>
+          <h2>End-to-End <span class="serif-accent">Capabilities</span></h2>
+          <p class="section-desc">Built for teams seeking someone who understands how the entire system works—from UI, APIs, and AI pipelines to financial records and SEO growth.</p>
+        </div>
+      </div>
+      <div class="cap-grid">
+        <article class="cap-card spotlight-card">
+          <div>
+            <span class="eyebrow">01 / Primary</span>
+            <h3>App &amp; Web Engineering</h3>
+            <p>Full-stack MERN/Next.js apps, Supabase PWAs, and WordPress/Elementor Pro portals engineered for speed and conversion.</p>
+          </div>
+          <div class="tag-row"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">WordPress</span></div>
+        </article>
+        <article class="cap-card spotlight-card">
+          <div>
+            <span class="eyebrow">02 / Future Stack</span>
+            <h3>AI, RAG &amp; Cloud Lab</h3>
+            <p>Multi-model LLM orchestration, RAG/MCP pipelines, n8n workflows, and containerization labs with Docker &amp; Kubernetes.</p>
+          </div>
+          <div class="tag-row"><span class="tag">LLM &amp; RAG</span><span class="tag">MCP</span><span class="tag">n8n</span><span class="tag">Docker</span><span class="tag">Kubernetes</span></div>
+        </article>
+        <article class="cap-card spotlight-card">
+          <div>
+            <span class="eyebrow">03 / Creative &amp; Growth</span>
+            <h3>AI Generation &amp; SEO</h3>
+            <p>AI image/video generation pipelines, graphic design systems, Technical SEO, Schema.org, and Core Web Vitals tuning.</p>
+          </div>
+          <div class="tag-row"><span class="tag">AI Graphics</span><span class="tag">Figma</span><span class="tag">Canva Pro</span><span class="tag">Illustrator</span><span class="tag">SEO</span></div>
+        </article>
+        <article class="cap-card spotlight-card">
+          <div>
+            <span class="eyebrow">04 / Operations</span>
+            <h3>MIS &amp; Transaction Ops</h3>
+            <p>B.Com + 5+ years managing financial &amp; non-financial transaction records, GST 2.0, GSTR-1/3B, Excel KPIs, and SQL/Python ETL.</p>
+          </div>
+          <div class="tag-row"><span class="tag">B.Com</span><span class="tag">Excel KPI</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">GST 2.0</span></div>
+        </article>
       </div>
     </section>
 
@@ -358,17 +403,17 @@
             <li>
               <span class="time-badge">2024 &ndash; 2026</span>
               <strong>Diploma in Pharmacy (D.Pharm) &bull; Hospital Training</strong>
-              <p>Genex College of Pharmaceutical Science &amp; Technology, Chinsurah. <em>Currently completing Hospital Training; Registered Pharmacist (PCI West Bengal) expected 2027.</em></p>
+              <p>Genex College of Pharmaceutical Science &amp; Technology, Chinsurah. <em>Exams completed; ~2 months Hospital Training remaining; Registered Pharmacist (PCI West Bengal) expected 2027.</em></p>
             </li>
             <li>
-              <span class="time-badge">2021 &ndash; Present</span>
+              <span class="time-badge">2021 &ndash; 2026</span>
               <strong>Retail Pharmacy &amp; Family Business Operations (5+ Years)</strong>
-              <p>50+ daily customers, stockist procurement, GST 2.0 billing, FEFO batch/expiry control, and Schedule H compliance.</p>
+              <p>50+ daily customers, stockist procurement, GST 2.0 billing, FEFO control, and Schedule H logs. Day-to-day store operations now transitioned to younger brother/family team.</p>
             </li>
             <li>
               <span class="time-badge">2024 &ndash; Present</span>
-              <strong>Data Engineering, Data Science &amp; Data Analytics</strong>
-              <p>SQL, Python (Pandas/NumPy), ETL architecture, schema modeling, and decision dashboards.</p>
+              <strong>AI Automation, LLM/RAG, Cloud &amp; Data Analytics</strong>
+              <p>LLM &amp; RAG pipelines, MCP workflows, n8n, Docker &amp; Kubernetes (lab), SQL, Python (Pandas/NumPy), ETL, and AI Image/Video Generation.</p>
             </li>
             <li>
               <span class="time-badge">2020 &ndash; 2021</span>
