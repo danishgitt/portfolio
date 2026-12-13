@@ -1,0 +1,41 @@
+# Danish Shoaib — Portfolio, Systems & Role-Targeted ATS Resumes
+
+> Full-Stack Web Developer (Next.js, React, Node.js, WordPress, MERN), Technical SEO & Digital Growth Specialist, Data Analytics & ETL Practitioner (SQL, Python), B.Com Graduate, and D.Pharm (Hospital Training, PCI West Bengal Registered Pharmacist expected 2027) with 5+ years of retail pharmacy and family business operations.
+
+## Core Positioning
+- **Engineering Style:** Systems-First + AI-Accelerated Engineering. Understands end-to-end architecture from DNS, TLS, and edge CDNs (Vercel, Hostinger, LiteSpeed) to responsive React/Next.js/WordPress UIs, RESTful APIs, MongoDB/PostgreSQL/Supabase databases, Technical SEO (Schema.org, Core Web Vitals), and SQL/Python ETL analytics.
+- **Work Strengths:** Rapid onboarding (quick learner), reliable end-to-end plan execution, commercial/accounting rigor (B.Com), and regulatory compliance (GST 2.0, Schedule H, FEFO inventory control).
+- **Availability:** Remote (EMEA/Europe CET, Gulf GST, APAC SGT overlap) and Relocation (India, Gulf/UAE, Tanzania/East Africa, Europe, Asia).
+
+## Direct Links & Contact
+- Portfolio Hub: https://danishgitt.github.io/portfolio/
+- GitHub: https://github.com/danishgitt
+- LinkedIn: https://linkedin.com/in/danishshoaib-in
+- Email: dnsh00786@gmail.com
+- Phone / WhatsApp: +91 85848 85450
+
+## Role-Targeted ATS Resumes (PDF)
+- [Master Hybrid ATS Resume](https://danishgitt.github.io/portfolio/Danish_Shoaib_Resume.pdf)
+- [Full-Stack Web Developer Resume (Global Remote / Bias-Safe)](https://danishgitt.github.io/portfolio/Danish_Shoaib_FullStack_Web_Developer_Resume.pdf)
+- [Technical SEO & Data Analytics Resume (Global Remote / Bias-Safe)](https://danishgitt.github.io/portfolio/Danish_Shoaib_SEO_Data_Analytics_Resume.pdf)
+- [Pharmacy Operations, Hospital Training & Healthcare Systems Resume](https://danishgitt.github.io/portfolio/Danish_Shoaib_Pharmacy_Operations_Resume.pdf)
+
+## 11 Live Production Web Portals & Apps
+1. **CalcuttaRx** (https://pharmacybills.vercel.app/ | https://github.com/danishgitt/pharmacy-billing) — Next.js, React, Node.js, Express, MongoDB, Vercel. Pharmacy billing CRM automating 4 GST 2.0 slabs (0%/5%/18%/40%), FEFO batch/expiry alerts, GSTR-1/3B reporting, Schedule H logs, and prescription attachments.
+2. **NextEra Interiors** (https://nexterainterior.co.in/) — WordPress 6.9, PHP 8.3, LiteSpeed, Elementor Pro, Forminator, Chaty.
+3. **Biswakarma Engineering Corporation** (https://biswakarmaengineering.com/) — WordPress 6.9, PHP 8.3, LiteSpeed, Elementor Pro, Smart Slider 3, Chaty.
+4. **Budge Budge Fabricating Works (BBFW)** (https://bbfw.co.in/) — WordPress 7, PHP 8.3, Hostinger CDN, Elementor Pro, Forminator, Chaty.
+5. **EPC Engineering** (https://epcengg.com/) — WordPress 7, PHP 8.3, LiteSpeed, Elementor, Forminator, Smart Slider 3.
+6. **Cinecrest Artist Management** (https://cinecrestartist.com/) — WordPress 7, PHP 8.3, Astra, Elementor, WooCommerce, Chaty.
+7. **Assam Bangiya Saraswat Math** (https://absmath.vercel.app/ | https://github.com/danishgitt/absmath) — HTML5, Tailwind CSS, JavaScript, Supabase, PWA Manifest.
+8. **Implex Engineering Works** (https://implexengineeringworks.vercel.app/) — HTML5, Bootstrap 5, Swiper.js, GLightbox, AOS, Vercel.
+9. **Al Haram Abaya & Boutique** (https://alharamabaya.com/) — HTML5, CSS3, Modular Vanilla JS, Hostinger CDN.
+10. **Calcutta Node** (https://calcuttanode.vercel.app/ | https://github.com/danishgitt/calcuttanode) — React, Vite, Google Identity Services, Vercel.
+11. **Alvo Grow** (https://alvogrow-web.vercel.app/) — Next.js App Router, React, Server Components, Vercel.
+
+## Open-Source & AI Automation Lab
+- `wifimerger` (Go, gVisor/tun2socks multi-link TCP/IP connection bonder): https://github.com/danishgitt/wifimerger
+- `AI-FreeModels` (LLM/RAG/MCP directory & VRAM calculator): https://github.com/danishgitt/AI-FreeModels
+- `AI-ContentCreation` (Python + Gemini + Azure TTS video pipeline): https://github.com/danishgitt/AI-ContentCreation
+- `n8n-automation-templates` (100+ workflow blueprints): https://github.com/danishgitt/n8n-automation-templates
+- `D.Pharm-II-MasterPrep` (ER-2020 pharmacy prep portal): https://github.com/danishgitt/D.Pharm-II-MasterPrep
