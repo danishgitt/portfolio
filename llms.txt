@@ -3,9 +3,8 @@
 > Full-Stack Web Developer (Next.js, React, Node.js, WordPress, MERN), Technical SEO & Digital Growth Specialist, Data Analytics & ETL Practitioner (SQL, Python), B.Com Graduate, and D.Pharm (Hospital Training, PCI West Bengal Registered Pharmacist expected 2027) with 5+ years of retail pharmacy and family business operations.
 
 ## Core Positioning
-- **Engineering Style:** Systems-First + AI-Accelerated Engineering. Understands end-to-end architecture from DNS, TLS, and edge CDNs (Vercel, Hostinger, LiteSpeed) to responsive React/Next.js/WordPress UIs, RESTful APIs, MongoDB/PostgreSQL/Supabase databases, Technical SEO (Schema.org, Core Web Vitals), and SQL/Python ETL analytics.
-- **Work Strengths:** Rapid onboarding (quick learner), reliable end-to-end plan execution, commercial/accounting rigor (B.Com), and regulatory compliance (GST 2.0, Schedule H, FEFO inventory control).
-- **Availability:** Remote (EMEA/Europe CET, Gulf GST, APAC SGT overlap) and Relocation (India, Gulf/UAE, Tanzania/East Africa, Europe, Asia).
+- **Engineering Style:** Systems-First + AI-Accelerated Engineering. Understands end-to-end architecture from DNS, TLS, and edge CDNs (Vercel, Hostinger, LiteSpeed) to responsive React/Next.js/WordPress UIs, RESTful APIs, MongoDB/PostgreSQL/Supabase databases, Technical SEO (Schema.org, Core Web Vitals), LLM/RAG pipelines, n8n automation, Docker & Kubernetes (lab/foundational), and SQL/Python ETL analytics.
+- **Career Focus & Availability:** First preference: App & Full-Stack Web Development / AI Engineering; Second preference: Official MIS, Financial & Non-Financial Transaction Recordkeeping & Data Operations. Currently completing mandatory 3-month Hospital Pharmacy Training while finishing technical projects ahead of relocating to a growth tech hub (open to Remote EMEA/APAC/Gulf/Global and relocation across India, Tanzania, Gulf, Asia, and Europe).
 
 ## Direct Links & Contact
 - Portfolio Hub: https://danishgitt.github.io/portfolio/
@@ -19,6 +18,7 @@
 - [Full-Stack Web Developer Resume (Global Remote / Bias-Safe)](https://danishgitt.github.io/portfolio/Danish_Shoaib_FullStack_Web_Developer_Resume.pdf)
 - [Technical SEO & Data Analytics Resume (Global Remote / Bias-Safe)](https://danishgitt.github.io/portfolio/Danish_Shoaib_SEO_Data_Analytics_Resume.pdf)
 - [Pharmacy Operations, Hospital Training & Healthcare Systems Resume](https://danishgitt.github.io/portfolio/Danish_Shoaib_Pharmacy_Operations_Resume.pdf)
+- [MIS, Data Operations & Financial/Non-Financial Recordkeeping Resume](https://danishgitt.github.io/portfolio/Danish_Shoaib_MIS_Accounts_Data_Operations_Resume.pdf)
 
 ## 11 Live Production Web Portals & Apps
 1. **CalcuttaRx** (https://pharmacybills.vercel.app/ | https://github.com/danishgitt/pharmacy-billing) — Next.js, React, Node.js, Express, MongoDB, Vercel. Pharmacy billing CRM automating 4 GST 2.0 slabs (0%/5%/18%/40%), FEFO batch/expiry alerts, GSTR-1/3B reporting, Schedule H logs, and prescription attachments.
